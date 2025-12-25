@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Link Practice</title>
+</head>
+<body>
+
+    <h1>HTML Links Practice</h1>
+
+    <!-- Simple Link -->
+    <a href="https://www.google.com">Visit Google</a>
+    <br><br>
+
+    <!-- Link opening in new tab -->
+    <a href="https://www.youtube.com" target="_blank">Open YouTube in New Tab</a>
+    <br><br>
+
+    <!-- Email Link -->
+    <a href="mailto:test@gmail.com">Send Email</a>
+    <br><br>
+
+    <!-- Phone Link -->
+    <a href="tel:+923001234567">Call Now</a>
+    <br><br>
+
+    <!-- Download Link -->
+    <a href="file.pdf" download>Download PDF</a>
+    <br><br>
+
+    <!-- Image as Link -->
+    <a href="https://www.facebook.com">
+        <img src="https://via.placeholder.com/150" alt="Facebook">
+    </a>
+
+</body>
+</html>
